@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteCart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar">
+        <h2>EliteCart</h2>
+
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+
+        </div>
+        <div class="navbar-menu-toggle" >
+            <i class="fa-solid fa-bars" onclick="showNavbar()"></i>
+        </div>
+
+         <div class="side-navbar">
+        <p style="text-align:right;" onclick="closeNavbar()">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+
+        </div>
+    </div>
+
+
+    </nav>
+    <div class="product-section">
+        <form class="product-search">
+            <input type="text" placeholder="Search products..." id="search">
+             <i class="fa-solid fa-magnifying-glass"></i>
+         </form>
+             <div class="products" id="products">
+                <div class="products-box">
+                    <img src="white.jpg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$29.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white1.jpg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$59.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white2.jpg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$49.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white8.jpeg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$29.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white3.jpg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$39.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white4.jpg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$29.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white5.jpg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$69.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white6.jpeg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$29.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="white7.jpeg" style="width:200px; height:200px;" >
+                    <h3>White Shirt</h3>
+                    <p>$29.99</p>
+                </div>
+
+                 <div class="products-box">
+                    <img src="black.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$30.99</p>
+
+                </div>
+
+                <div class="products-box">
+                    <img src="black1.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$30.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="black2.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$80.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="black3.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$70.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="black4.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$20.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="black5.jpg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$40.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="black6.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$30.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="black.jpeg" style="width:200px; height:200px;">
+                    <h3>Black Shirt</h3>
+                    <p>$30.99</p>
+
+                </div>
+                 <div class="products-box">
+                    <img src="saree.jpeg" style="width:200px; height:200px;">
+                    <h3>Saree</h3>
+                    <p>$440.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="saree1.jpeg" style="width:200px; height:200px;">
+                    <h3>Saree</h3>
+                    <p>$230.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="saree2.jpeg" style="width:200px; height:200px;">
+                    <h3>Saree</h3>
+                    <p>$460.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="saree3.jpeg" style="width:200px; height:200px;">
+                    <h3>Saree</h3>
+                    <p>$110.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="saree4.jpeg" style="width:200px; height:200px;">
+                    <h3>Saree</h3>
+                    <p>$560.99</p>
+                </div>
+                <div class="products-box">
+                    <img src="saree5.jpeg" style="width:200px; height:200px;">
+                    <h3>Saree</h3>
+                    <p>$407.99</p>
+                </div>
+
+                <div class="products-box">
+                    <img src="kurtha.jpeg" style="width:200px; height:200px;">
+                    <h3>Kurta</h3>
+                    <p>$550.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="kurtha1.jpeg" style="width:200px; height:200px;">
+                    <h3>Kurta</h3>
+                    <p>$540.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="kurtha2.jpeg" style="width:200px; height:200px;">
+                    <h3>Kurta</h3>
+                    <p>$750.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="kurtha3.jpeg" style="width:200px; height:200px;">
+                    <h3>Kurta</h3>
+                    <p>$650.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="kurtha4.jpeg" style="width:200px; height:200px;">
+                    <h3>Kurta</h3>
+                    <p>$550.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="kurtha5.jpeg" style="width:200px; height:200px;">
+                    <h3>Kurta</h3>
+                    <p>$850.99</p>
+
+                </div>
+
+                 <div class="products-box">
+                    <img src="glass.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$49.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass1.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$29.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass2.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$39.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass3.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$59.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass4.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$39.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass5.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$49.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass6.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$29.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass7.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$49.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass8.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$69.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="glass9.jpeg" style="width:200px; height:200px;">
+                    <h3>Cool Glasses</h3>
+                    <p>$39.99</p>
+
+                </div>
+
+
+                 <div class="products-box">
+                    <img src="jeans.jpeg" style="width:200px; height:200px;">
+                    <h3>Jeans</h3>
+                    <p>$39.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="jeans1.jpeg" style="width:200px; height:200px;">
+                    <h3>Jeans</h3>
+                    <p>$29.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="jeans2.jpeg" style="width:200px; height:200px;">
+                    <h3>Jeans</h3>
+                    <p>$59.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="jeans3.jpeg" style="width:200px; height:200px;">
+                    <h3>Jeans</h3>
+                    <p>$69.99</p>
+
+                </div>
+                <div class="products-box">
+                    <img src="jeans4.jpeg" style="width:200px; height:200px;">
+                    <h3>Jeans</h3>
+                    <p>$79.99</p>
+
+                </div>
+         
+
+             </div>
+       
+        
+
+    </div>    
+
+
+
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingText">EliteCart</h2>
+                <p>Your one-stop shop for the latest fashion trends and unbeatable deals. Experience shopping like never before with EliteCart!</p>
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-facebook-f footer-icon" style="color:#ffffff" ></i>
+                    <i class="fa-brands fa-twitter footer-icon" style="color:#ffffff"></i>
+                    <i class="fa-brands fa-instagram footer-icon" style="color:#ffffff"></i>
+                    <i class="fa-brands fa-linkedin-in footer-icon" style="color:#ffffff"></i>
+                </div>
+                
+            </div>
+        </div>
+        <p>@2024 EliteCart. All rights reserved.</p>
+    </div>
+
+    <script src="collection.js"></script>
+</body>
+</html>
