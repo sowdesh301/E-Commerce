@@ -1,5 +1,5 @@
 var sidenav = document.querySelector(".side-navbar");
-sidenav.style.display="none";
+
 
 function showNavbar()
 {
@@ -8,9 +8,9 @@ function showNavbar()
 }
 function closeNavbar()
 {
-    sidenav.style.left="-40%";
+    sidenav.style.left="-50%";
 }
-var button = document.getElementById("shop");
+var shop = document.getElementById("shop");
 function next()
 {
     window.location.href="collection.html";

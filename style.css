@@ -41,14 +41,14 @@ body
 .side-navbar
 {
     background-color: #1D232C;
-    width: 40%;
+    width: 50%;
     height: 100%;
     position: fixed;
     top:0;
-    left: 0;
+    left:-80%;
     padding: 20px;
     color: white;
-    display: none;
+   
     transition: 2s;
 
 }
@@ -225,6 +225,8 @@ body
     margin-left: 20%;
     border-radius: 10px;
     
+    
+    
 
 }
 .contact-form
@@ -232,6 +234,8 @@ body
     display: flex;
     flex-direction: column;
     gap: 20px;
+ 
+
 }
 
 .contact-form input, .contact-form textarea
@@ -239,6 +243,7 @@ body
     padding: 10px;
     border-radius: 5px;
     border: none;
+
 }
 .contact-form button
 {
@@ -252,7 +257,7 @@ body
     
 }
 
-@media screen and(max-width:700px)
+@media screen and (max-width:500px)
 {
     .navbar-menu-toggle
     {
@@ -268,10 +273,15 @@ body
     }
     .service
     {
-        display: none;
+        display: block;
     }
     .service-container-2
     {
         flex-direction: column;
     }
+    .contact
+    {
+        margin-left: 12%;
+    }
+   
 }
